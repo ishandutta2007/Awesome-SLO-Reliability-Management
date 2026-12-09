@@ -45,9 +45,9 @@ The **SLO & Reliability Management** market is estimated at **$8-12B** (2024) an
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars — descending*
+*Sorted by GitHub_Stars — descending*
 
-| Repo | Stars | Description | Badge |
+| Repo | GitHub_Stars | Description | Badge |
 |------|-------|-------------|-------|
 | [uptime-kuma](https://github.com/louislam/uptime-kuma/stargazers) | 95,360 | Self-hosted open-source availability monitor and status page generator ideal for tracking external endpoint uptime SLIs and historical SLA percentages. | [![Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers) |
 | [grafana](https://github.com/grafana/grafana/stargazers) | 78,558 | Industry-standard open-source visualization platform providing rich SLO error-budget gauges, burn-rate charts, and multi-source reliability dashboards. | [![Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) |
